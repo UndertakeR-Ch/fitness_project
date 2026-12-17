@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет — PULSE</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%8B%3C/text%3E%3C/svg%3E">
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container flex items-center justify-between py-4" aria-label="Основная навигация">
+      <a href="index.html" class="logo">PULSE</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="classes.html">Направления</a></li>
+        <li><a href="index.html" class="btn btn-ghost">Выйти</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container" style="padding: 48px 20px 64px;">
+    <h1 class="text-2xl md:text-3xl font-semibold mb-2">Привет, Иван!</h1>
+    <p class="mb-8" style="color:var(--color-muted)">Абонемент активен до 14 января 2027 года.</p>
+
+    <dl class="dash-grid mb-12">
+      <div class="dash-card">
+        <dt>Следующая тренировка</dt>
+        <dd>Сегодня, 19:00</dd>
+      </div>
+      <div class="dash-card">
+        <dt>Посещений за месяц</dt>
+        <dd>14</dd>
+      </div>
+      <div class="dash-card">
+        <dt>Абонемент</dt>
+        <dd>Unlimited</dd>
+      </div>
+      <div class="dash-card">
+        <dt>Персональный тренер</dt>
+        <dd>Анна К.</dd>
+      </div>
+    </dl>
+
+    <h2 class="text-xl md:text-2xl font-semibold mb-4">Расписание на неделю</h2>
+    <div>
+      <div class="schedule-row">
+        <strong>Пн, 19:00</strong>
+        <span>Силовой зал</span>
+        <span style="color:var(--color-muted)">Тренер: Дмитрий</span>
+      </div>
+      <div class="schedule-row">
+        <strong>Ср, 07:30</strong>
+        <span>Йога и растяжка</span>
+        <span style="color:var(--color-muted)">Тренер: Анна</span>
+      </div>
+      <div class="schedule-row">
+        <strong>Пт, 18:30</strong>
+        <span>Кроссфит и HIIT</span>
+        <span style="color:var(--color-muted)">Тренер: Марк</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-copy">© 2026 PULSE. Учебный проект.</p>
+  </footer>
+
+</body>
+</html>

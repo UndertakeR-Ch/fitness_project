@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PULSE — фитнес-клуб</title>
+  <meta name="description" content="PULSE — фитнес-клуб: силовой зал, кроссфит, йога. Первое занятие бесплатно.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%8B%3C/text%3E%3C/svg%3E">
+
+  <!-- 1. Подключение Tailwind CSS -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- 2. Подключение своего CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container flex items-center justify-between py-4" aria-label="Основная навигация">
+      <a href="index.html" class="logo">PULSE</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="classes.html">Направления</a></li>
+        <li><a href="login.html" class="btn btn-ghost">Войти</a></li>
+        <li><a href="register.html" class="btn btn-primary">Регистрация</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1 class="hero-title text-4xl md:text-6xl lg:text-7xl font-bold">Тренируйся сильнее.<br>Живи дольше.</h1>
+        <p class="hero-sub text-base md:text-lg">Персональные тренировки, групповые классы и восстановление — всё в одном клубе с залом у парка.</p>
+        <div class="hero-cta">
+          <a href="register.html" class="btn btn-primary btn-lg">Записаться на пробное занятие</a>
+          <a href="classes.html" class="btn btn-ghost btn-lg">Смотреть направления</a>
+        </div>
+        <dl class="stats">
+          <div><dt>12</dt><dd>направлений</dd></div>
+          <div><dt>24</dt><dd>тренера</dd></div>
+          <div><dt>06:00–23:00</dt><dd>без выходных</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="classes" id="classes">
+      <div class="container">
+        <h2 class="text-2xl md:text-3xl font-semibold mb-6">Выберите направление</h2>
+        <div class="cards">
+          <article class="card">
+            <span class="badge">Новинка</span>
+            <div class="card-icon">🏋️</div>
+            <h3 class="text-xl font-semibold mt-3 mb-2">Силовой зал</h3>
+            <p class="text-sm" style="color:var(--color-muted)">Свободные веса, тренажёры и персональный тренер для роста силы.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🥊</div>
+            <h3 class="text-xl font-semibold mt-3 mb-2">Кроссфит и HIIT</h3>
+            <p class="text-sm" style="color:var(--color-muted)">Высокоинтенсивные интервальные тренировки для выносливости.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">🧘</div>
+            <h3 class="text-xl font-semibold mt-3 mb-2">Йога и растяжка</h3>
+            <p class="text-sm" style="color:var(--color-muted)">Восстановление, гибкость и дыхательные практики.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div class="container cta-banner-inner">
+        <h2 class="text-2xl md:text-3xl font-semibold">Первое занятие — бесплатно</h2>
+        <p class="mt-2" style="color:var(--color-muted)">Приходите, оцените зал и получите план тренировок от тренера.</p>
+        <a href="register.html" class="btn btn-primary btn-lg">Записаться</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="logo">PULSE</p>
+        <p class="mt-2">ул. Спортивная, 14<br>Санкт-Петербург</p>
+      </div>
+      <div>
+        <h3>Клуб</h3>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="classes.html">Направления</a></li>
+          <li><a href="login.html">Войти</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <ul>
+          <li><a href="tel:+78121234567">+7 (812) 123-45-67</a></li>
+          <li><a href="mailto:hello@pulse-club.ru">hello@pulse-club.ru</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 PULSE. Учебный проект.</p>
+  </footer>
+
+  <a class="mobile-cta btn btn-primary sm:block md:hidden" href="register.html">Записаться</a>
+
+</body>
+</html>
