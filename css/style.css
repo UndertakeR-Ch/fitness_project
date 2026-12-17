@@ -1,11 +1,12 @@
 
 /* =========================================================
    PULSE — FITNESS CLUB
-   Полностью адаптивная версия
+   Responsive CSS + Floating Mobile Button
    ========================================================= */
 
-/* --- Шрифты --- */
+/* --- Fonts --- */
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
 
 /* =========================================================
    1. CSS VARIABLES
@@ -26,7 +27,10 @@
   --font-body: 'Inter', sans-serif;
 }
 
-/* --- Общие настройки --- */
+
+/* =========================================================
+   2. GLOBAL SETTINGS
+   ========================================================= */
 
 * {
   box-sizing: border-box;
@@ -57,7 +61,10 @@ iframe {
   max-width: 100%;
 }
 
-h1, h2, h3, .logo {
+h1,
+h2,
+h3,
+.logo {
   font-family: var(--font-head);
   letter-spacing: 0.01em;
   margin: 0;
@@ -75,8 +82,9 @@ a {
   padding: 0 20px;
 }
 
+
 /* =========================================================
-   2. ANIMATIONS
+   3. ANIMATIONS
    ========================================================= */
 
 @keyframes fadeUp {
@@ -135,8 +143,9 @@ a {
   transform: translateY(-2px);
 }
 
+
 /* =========================================================
-   3. HEADER / NAVIGATION
+   4. HEADER
    ========================================================= */
 
 .header {
@@ -150,8 +159,6 @@ a {
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-/* Расположение элементов шапки */
-
 .header .container {
   display: flex;
   align-items: center;
@@ -160,6 +167,7 @@ a {
   flex-wrap: wrap;
 
   min-width: 0;
+
   padding-top: 12px;
   padding-bottom: 12px;
 }
@@ -189,8 +197,9 @@ a {
   color: var(--color-primary);
 }
 
+
 /* =========================================================
-   4. BUTTONS
+   5. BUTTONS
    ========================================================= */
 
 .btn {
@@ -231,8 +240,9 @@ a {
   font-size: 1.05rem;
 }
 
+
 /* =========================================================
-   5. HERO SECTION
+   6. HERO SECTION
    ========================================================= */
 
 .hero {
@@ -270,8 +280,9 @@ a {
   max-width: 100%;
 }
 
+
 /* =========================================================
-   6. STATISTICS
+   7. STATISTICS
    ========================================================= */
 
 .stats {
@@ -305,8 +316,9 @@ a {
   font-size: 0.9rem;
 }
 
+
 /* =========================================================
-   7. CARDS — CSS GRID
+   8. CARDS
    ========================================================= */
 
 .cards {
@@ -346,8 +358,9 @@ a {
   border-radius: 999px;
 }
 
+
 /* =========================================================
-   8. CTA BANNER
+   9. CTA BANNER
    ========================================================= */
 
 .cta-banner {
@@ -364,8 +377,9 @@ a {
   margin-top: 20px;
 }
 
+
 /* =========================================================
-   9. FOOTER
+   10. FOOTER
    ========================================================= */
 
 .footer {
@@ -402,8 +416,9 @@ a {
   font-size: 0.8rem;
 }
 
+
 /* =========================================================
-   10. AUTHENTICATION — LOGIN / REGISTER
+   11. LOGIN / REGISTER
    ========================================================= */
 
 .auth-wrap {
@@ -491,8 +506,9 @@ a {
   text-decoration: underline;
 }
 
+
 /* =========================================================
-   11. DASHBOARD
+   12. DASHBOARD
    ========================================================= */
 
 .dash-grid {
@@ -533,8 +549,40 @@ a {
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
+
 /* =========================================================
-   12. TABLET — 768px
+   13. FLOATING MOBILE CTA BUTTON
+   ========================================================= */
+
+.mobile-cta {
+  position: fixed !important;
+
+  right: 20px !important;
+  left: auto !important;
+
+  bottom: calc(28px + env(safe-area-inset-bottom)) !important;
+
+  z-index: 1000;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: auto;
+  max-width: calc(100vw - 40px);
+
+  margin: 0 !important;
+
+  padding: 14px 26px;
+
+  border-radius: 18px;
+
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================================================
+   14. TABLET — 768px
    ========================================================= */
 
 @media (min-width: 768px) {
@@ -556,10 +604,12 @@ a {
     align-items: center;
     gap: var(--gap);
   }
+
 }
 
+
 /* =========================================================
-   13. DESKTOP — 1280px
+   15. DESKTOP — 1280px
    ========================================================= */
 
 @media (min-width: 1280px) {
@@ -571,10 +621,12 @@ a {
   .dash-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
+
 }
 
+
 /* =========================================================
-   14. MOBILE — 600px
+   16. MOBILE — 600px
    ========================================================= */
 
 @media (max-width: 600px) {
@@ -592,9 +644,15 @@ a {
     font-size: 1.3rem;
   }
 
-  .nav-links {
+  .header nav {
     order: 3;
     flex: 1 0 100%;
+    min-width: 0;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
 
     justify-content: center;
     gap: 18px;
@@ -681,7 +739,7 @@ a {
     gap: 24px;
   }
 
-  /* Auth */
+  /* Authentication */
 
   .auth-wrap {
     padding: 32px 16px;
@@ -698,10 +756,27 @@ a {
     padding: 32px 16px;
   }
 
+  /* Floating button */
+
+  .mobile-cta {
+    position: fixed !important;
+
+    right: 20px !important;
+    left: auto !important;
+
+    bottom: calc(28px + env(safe-area-inset-bottom)) !important;
+
+    width: auto;
+    max-width: calc(100vw - 40px);
+
+    padding: 14px 26px;
+  }
+
 }
 
+
 /* =========================================================
-   15. SMALL MOBILE — 375px AND BELOW
+   17. SMALL MOBILE — 375px
    ========================================================= */
 
 @media (max-width: 375px) {
@@ -757,6 +832,12 @@ a {
 
   .dash-card {
     padding: 16px;
+  }
+
+  .mobile-cta {
+    right: 16px !important;
+    left: auto !important;
+    bottom: calc(28px + env(safe-area-inset-bottom)) !important;
   }
 
 }
